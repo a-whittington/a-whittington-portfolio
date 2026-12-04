@@ -1,0 +1,4 @@
+# Zodiac Dogs
+## Project Concept:
+
+For this Illustration project I was tasked with creating a series of pieces representing the zodiac signs. I chose to represent them as different breeds of dogs in various scenes and situations that seemed to suit their chosen sign. The assignment was open ended, so I searched for inspiration, and ended up referencing [this blog post](https://dogcoach.dog/blogs/dogcoach-blog-1/which-dog-breed-matches-your-zodiac-sign?shem=aimgspe,i3ppal,). Over the course of the month I developed the idea, sketched and planned each of the twelve drawings, changed some of them with helpful critiques from my classmates, and created some of my finest work to date.
